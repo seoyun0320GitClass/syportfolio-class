@@ -22,7 +22,7 @@ const projectDetails = {
   }
 };
 
-const modal = document.querySelector("#project-modal");
+const modal = document.querySelector("#project-modal"); 
 const modalContent = modal.querySelector(".modal-content");
 const modalTitle = document.querySelector("#modal-title");
 const modalDescription = document.querySelector("#modal-description");
