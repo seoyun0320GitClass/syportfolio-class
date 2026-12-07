@@ -1,4 +1,4 @@
-const projectDetails = {
+const projectDetails = { 
   mellow: {
     title: "Mellow Coffee", 
     description: "나만의 커피 취향을 발견하고 매달 새로운 원두를 만나는 구독 경험을 설계했습니다. 브랜드의 따뜻한 무드를 디지털 화면 전반에 일관되게 담았습니다.",
